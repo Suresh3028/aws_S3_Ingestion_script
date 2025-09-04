@@ -1,0 +1,4 @@
+curl "https://api.openweathermap.org/data/2.5/weather?q=Nellore&appid=3c82bd>
+export OPENWEATHER_API_KEY=3c82bd2bff189684b45b64f587423bbe
+
+
